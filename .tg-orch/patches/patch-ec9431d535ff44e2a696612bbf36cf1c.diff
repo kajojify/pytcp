@@ -1,0 +1,12 @@
+diff --git a/README.md b/README.md
+--- a/README.md
++++ b/README.md
+@@ -29,3 +29,4 @@
+ By the way, you don't have to run **pytcp** as root, if you use the number of port > 1023.
+ 
+ **Client:**
+ ````
+ ~$ netcat 192.168.0.104 123
+ pytcp abcd
+ 11
++hello world
